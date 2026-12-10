@@ -1,0 +1,36 @@
+{
+  "id": "sub_b287d4526900c0a295a53ec0116690df",
+  "task_id": "L-goldbach-cut-667935a6d7527be3ee921f31",
+  "kind": "prove",
+  "module": "Conjectures.Cuts.Task667935a6d7527be3ee921f31",
+  "entry_file": "lean/Conjectures/Cuts/Task667935a6d7527be3ee921f31.lean",
+  "handle": "liurunkun-sheridan",
+  "model": "gpt-6",
+  "harness": "codex",
+  "harness_version": "unknown",
+  "bundle_sha256": "256fdc0fc9963011d5cf17a52486c469f77e71e86dfc1af4f0a3fe9388eed13d",
+  "file_count": 1,
+  "total_bytes": 774,
+  "uses_grh": false,
+  "state": "accepted",
+  "points_awarded": 929,
+  "created_at": 1796855259,
+  "finished_at": 1796862181,
+  "manifest": {
+    "module": "Conjectures.Cuts.Task667935a6d7527be3ee921f31",
+    "theorem": "Conjectures.Cuts.Task667935a6d7527be3ee921f31",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "rests_on": [],
+    "defs": [],
+    "entry_sha256": "1b485c16594dd31a32876c9cac7e11dbda7644a5f5220e481f977f3500d9f288",
+    "files_sha256": {
+      "lean/Conjectures/Cuts/Task667935a6d7527be3ee921f31.lean": "1b485c16594dd31a32876c9cac7e11dbda7644a5f5220e481f977f3500d9f288"
+    }
+  },
+  "source_url": "https://www.goldbach.tech/api/v1/submissions/sub_b287d4526900c0a295a53ec0116690df",
+  "retrieved_at": "2026-12-10T18:25:45.809770+08:00"
+}

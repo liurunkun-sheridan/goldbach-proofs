@@ -1,0 +1,618 @@
+{
+  "handle": "liurunkun-sheridan",
+  "accepted_submissions": 4,
+  "lean_files": 87,
+  "source_bytes": 1466273,
+  "sha256_all_match_official_manifest": true,
+  "files": [
+    {
+      "submission_id": "sub_b287d4526900c0a295a53ec0116690df",
+      "path": "lean/Conjectures/Cuts/Task667935a6d7527be3ee921f31.lean",
+      "sha256": "1b485c16594dd31a32876c9cac7e11dbda7644a5f5220e481f977f3500d9f288",
+      "git_blob_sha": "5863a78a68a38a0aa1211f68cea9e91aa20bbe9d",
+      "bytes": 774
+    },
+    {
+      "submission_id": "sub_10ddb1b8dc48e44444b4240caa849459",
+      "path": "lean/Conjectures/Goldbach/Weyl1916PolynomialExponentialSumInequality.lean",
+      "sha256": "42d1cb3fc511605df372c1a11df3c5ff8e848db6451cb94ddc640a5149d0e450",
+      "git_blob_sha": "ec51f43abd65f32c67061b48969cf776b720a958",
+      "bytes": 114846
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment.lean",
+      "sha256": "2927661e3f7283dc41656d0b633d494950442234b59d8a8d212dc29a742b18ae",
+      "git_blob_sha": "6e40ac86cf5f3e1454255e0e9ea859afe2bf5bfe",
+      "bytes": 1015
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/AnalyticTools/BoundedAmplitude.lean",
+      "sha256": "d42b0f03f9fe22cbd8d086b6866ab0086049c0fdd5e7dad4b883c456fcf8a043",
+      "git_blob_sha": "8fa91563b3a06c652f7d35d9f42d8fcd9c463a44",
+      "bytes": 2216
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/AnalyticTools/ComplexAnalysis/PhragmenLindelof.lean",
+      "sha256": "e4da3aa1d28de7b65e55b8d8bd1624130c501052793be39b592a0a4505890ce9",
+      "git_blob_sha": "0c8917bb658e1655b8943d333be64a72acda7b67",
+      "bytes": 76417
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/AnalyticTools/ComplexAnalysis/RectangleIntegrals.lean",
+      "sha256": "a36a71ff89a7b658a9b35f5fb4645e4ba8761a832371c3417bb5496e7fa34c0d",
+      "git_blob_sha": "5038f6b5002120ebfaff23502706bdd5d2a0a59e",
+      "bytes": 17002
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/AnalyticTools/ComplexAnalysis/VerticalCauchy.lean",
+      "sha256": "efc8d03047b783d4aae1d050fa5e84b0ce2cc1233442a24d55828dfb87d23fc6",
+      "git_blob_sha": "f6e2faffb7913b2d095cbc91c64eb8d53604252d",
+      "bytes": 6044
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/AnalyticTools/FourierPowerContours.lean",
+      "sha256": "9a4ba37db6d3a81896a6febe972f01a8b1f3570251e0cc32780e1b19469e4f36",
+      "git_blob_sha": "79fd0c79e01f0cbde934f3ed1b4437e977366200",
+      "bytes": 2511
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/AnalyticTools/Gamma/Basic.lean",
+      "sha256": "37de7d5c1968d4ada4ef27cea1e91d4ca23b5b1efd04ed828744ee871a438e83",
+      "git_blob_sha": "74d9073beb8b50de2f5b124534839be74c47252b",
+      "bytes": 59942
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/AnalyticTools/Gamma/Stirling.lean",
+      "sha256": "000d91e1045aae81465870c2c9704960a4b774ad78ed77061a533d3645834f7a",
+      "git_blob_sha": "04e6d9ec80c48f5cee8fc7a6d7e6b8b7c05e63d7",
+      "bytes": 86658
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/AnalyticTools/GammaLaplace.lean",
+      "sha256": "07b82a13b803de5afaff9e6ed049db3bb4a98a8b1fbc2344f28069d372dd60ae",
+      "git_blob_sha": "65a1808e9e5aded6dd4a6adc5b62a9ab67688e3e",
+      "bytes": 4966
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/AnalyticTools/HarmonicRemainder.lean",
+      "sha256": "0a32b0e85fe49a6e85041e2bd4c0633adbf6ca829276da48934477bc7d152c2f",
+      "git_blob_sha": "32ee997592fe08958ab74e5c1ee604c69338c3d6",
+      "bytes": 1237
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/AnalyticTools/IntegratedGaussianError.lean",
+      "sha256": "33034f67c4c19a6e9557ff5d3b44779abca6ae18398f83a21dce4e1c9065d190",
+      "git_blob_sha": "0e167b60c3c34624b4f69e36c1c6df301d8a77f5",
+      "bytes": 2906
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/AnalyticTools/MordellEvaluation.lean",
+      "sha256": "8ce03654ddfefd734b1d09f3813121a9466ece8934b4658a2357dd6b6a9d59e1",
+      "git_blob_sha": "9d705ac798489f2c1a05e5f1d5a99eb6ef245130",
+      "bytes": 3176
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/AnalyticTools/MordellGaussian.lean",
+      "sha256": "8db834f3dcb57a036a9c5db232e4c8829e6593251980e689d06e048582b81d81",
+      "git_blob_sha": "0f59a1fc787fc7f01ded9e5be25f2e7470488661",
+      "bytes": 2576
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/AnalyticTools/MordellIntegral.lean",
+      "sha256": "5e25927fcd1bca9593c2a57427379489201d8fcbb4228c03daf8afc3485d46e5",
+      "git_blob_sha": "bdf0352dc43cf4097d6d4a788d7675c0e1b85d1d",
+      "bytes": 15112
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/AnalyticTools/OscillatoryGamma.lean",
+      "sha256": "ec6f88990a1de6786423c2e8faa19d3bf2c5a8b27a88c8c82ade55aa61bbb5e4",
+      "git_blob_sha": "10c7e6e73f0535804f82383e3f8d8137e021a83a",
+      "bytes": 5683
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/AnalyticTools/QuadraticPowerApproximation.lean",
+      "sha256": "2058e7b4c0fa76297e723697f5e23bd3d0b4db6eeed794c20eb8ab0edb4f2cba",
+      "git_blob_sha": "47eb3341e483d8ec4cac918e7d3236e70d6b4198",
+      "bytes": 3244
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/AnalyticTools/Summation/Abel.lean",
+      "sha256": "7a1f7a678189654719a61d56657bcb19be1e770e89a831cba42cba4652053371",
+      "git_blob_sha": "47138e09bdf283a1eae50cee95b21a70a1dd26be",
+      "bytes": 53726
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/AnalyticTools/Summation/DyadicBlocks.lean",
+      "sha256": "1b83a2428a5eb45d25bd3d0fcb867e4ce07331c46fe6b298f167e8bcbce89b16",
+      "git_blob_sha": "af52885bbd3ac63f3ec1a7054b7bac194a599db4",
+      "bytes": 2171
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/AnalyticTools/Summation/EulerMaclaurin.lean",
+      "sha256": "21df0acd6559bc0258c13c538f1b96fa0201ad01de5665bce614e826147f46fa",
+      "git_blob_sha": "40658fe75e9aa3f020c0e56cbd7ad6a6c260bb96",
+      "bytes": 52153
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/AnalyticTools/Summation/MonotoneIntegralWeights.lean",
+      "sha256": "19bb8214a638f304b5f692acc554022f5fc7915f373a3f6cd19ba13c2de56692",
+      "git_blob_sha": "9c36e7a5f0d97de60449465e0e473a79487d6eae",
+      "bytes": 2608
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/AnalyticTools/Summation/Poisson.lean",
+      "sha256": "572e8dbc06af4f60e91a3760a0b8fc2ade05a65828f6dd6931ab541e29a4da86",
+      "git_blob_sha": "cf37bf3957e0793e71a728d12dd667d5c34d988a",
+      "bytes": 24645
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/AnalyticTools/Summation/WeightedIntegrals.lean",
+      "sha256": "7f52a643c3a330d4256869e1324675fa1baf96e64c4e749d0665332fc421e201",
+      "git_blob_sha": "bc12c2f4f0ccf87d8004dc5aa9a95a4f0ca0fcc0",
+      "bytes": 3419
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/AnalyticTools/Transforms.lean",
+      "sha256": "fc6ee4d48fed10e36a4916ca07e985c89e8a2b4d2bb13cd1b39f96e0a28e6bb3",
+      "git_blob_sha": "d3d2060e50328ef00fa93829a7f7b8acc6fd17d8",
+      "bytes": 19736
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/DirichletSeries/Convergence.lean",
+      "sha256": "9af6aa4512426699416d5b6c38c73ad65b7ccc046c283d48e757c8ea1c277c66",
+      "git_blob_sha": "b5186ba9364604e34a0a9fc0ec45b624adac43f7",
+      "bytes": 52569
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/DirichletSeries/VerticalOrder.lean",
+      "sha256": "14d73a876e33189893b792e0126f798e70862ea4c5d5107617bae8f543321c72",
+      "git_blob_sha": "5b6a7cb2cdf7f764755a63442554a0dfd2175d63",
+      "bytes": 86665
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/ExponentialSums/ShiftedSineHarmonics.lean",
+      "sha256": "a2cbb6a9438e5452a5a83e6b9f4a74c19ce3bce395bd6267bb95ca1420d21a76",
+      "git_blob_sha": "c74fed2fc42a7ef95892425fe836e1e7adf5c7a2",
+      "bytes": 4905
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/ExponentialSums/SineHarmonicSums.lean",
+      "sha256": "fdca7298e2d9e5a181085fac491bddf119da252ea882a1dfab64d4aca22be9ff",
+      "git_blob_sha": "f8ec0d0e378c8c73b72cb1834c7544182ae38840",
+      "bytes": 4611
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/ExponentialSums/StationaryFrequencyWindow.lean",
+      "sha256": "fcdacd3c6385096e9ba3140594e184a9eac7d5201e63e7fc0e8fc40858cec3de",
+      "git_blob_sha": "60565661a70f5a26bc72f82adac0c8d89f2b8791",
+      "bytes": 5262
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/ExponentialSums/VanDerCorput.lean",
+      "sha256": "905e13009ae1102c8ab57fbf9b20292f7372c6d0e4e88e47ae9ad228f870a244",
+      "git_blob_sha": "13b041def193812727a4c167c55074dacdc4b131",
+      "bytes": 9137
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/ExponentialSums/VanDerCorputPart1.lean",
+      "sha256": "178668d0f4dd10c7584d401b4cf623105bd4aba01ad5ff6e8441b91ebdcf1c8b",
+      "git_blob_sha": "36ab8f6b045f3bdddb665b308f9c44370e20205d",
+      "bytes": 58696
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/ExponentialSums/VanDerCorputPart2.lean",
+      "sha256": "af30dab4c70e0b1207e9067fae645745586b2aaf98499b74f8fc62274236c271",
+      "git_blob_sha": "53d5d4461b004595a50b8056d0e4fddb033aa2c9",
+      "bytes": 61455
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/ExponentialSums/VanDerCorputPart3.lean",
+      "sha256": "39407aff14a62a1ca13952e0176e52ad9dbd0a6a49196ee7494f612c1ab22da0",
+      "git_blob_sha": "1dc8d516773c2a2df54fce6fd490a2cbda884170",
+      "bytes": 127241
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/AsymptoticsAndMeans.lean",
+      "sha256": "604f56ae7c1216a747dadaebe6a7cb65618f8059bd6161b2087b9bf9e8934d09",
+      "git_blob_sha": "f03b8d77e4b5f71760b671ea7e262e96c09d8690",
+      "bytes": 88226
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/AsymptoticsAndMeansPart1.lean",
+      "sha256": "19ce49370ded1b06410859a2b95eff347b03e7fa6b5a9e06ddc5e44f37ae8149",
+      "git_blob_sha": "50ce74e2ec19c544cdc892278b8e1b625b203f33",
+      "bytes": 110350
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/CriticalCorrectedBlock.lean",
+      "sha256": "b57a3da5c24eb5dd475eb9bbd186b36f74fd773f1d3dc58ca20d0f880ee8378b",
+      "git_blob_sha": "01a6df2e619e4ab34ae91ed12a4dc1f884b0f6b2",
+      "bytes": 7604
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/CriticalCorrectionOscillation.lean",
+      "sha256": "e8a94818d90e05084e07584cdff398e8df370df40dd0df1abf9c115380b8d340",
+      "git_blob_sha": "3b9b6b24bffde1e6b383649236229693dd441c3f",
+      "bytes": 6947
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/CriticalCorrectionWeights.lean",
+      "sha256": "44cc1c6087ed26f5eaae7b0f56637b294a61971060ae6e99e5bc107dd6ffd3a7",
+      "git_blob_sha": "0dd1945ced736f6f7c82478d6be26d42e4440307",
+      "bytes": 6376
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/CriticalCosineExpansion.lean",
+      "sha256": "a4b467e7e78a9773dca4511f47c139b9c3455ef580fc6f6bcb07e1d7f086774e",
+      "git_blob_sha": "e2d1e8007588ffb767d2b70d4a2220ee9b4714fc",
+      "bytes": 7971
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/CriticalCosineKernels.lean",
+      "sha256": "1a155a76340109098e0a79c835dd84bd22ced6f681b77181d3c8e32324e718a8",
+      "git_blob_sha": "b5f72077d49c698739d1d59905ea9b53e3b0e35f",
+      "bytes": 5280
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/CriticalCosineOffDiagonal.lean",
+      "sha256": "e08ae97fccd5e5868aeec0bcc869d08d0f83037cccee6f62d5a8c60ef514bd77",
+      "git_blob_sha": "0e4f62d055873149e25676998ba6a58354bc98e8",
+      "bytes": 7907
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/CriticalDiagonalIntegral.lean",
+      "sha256": "ea0e7d375933ec23ee0beb8f0714f347a0add74c167f1b59f49f483057b377fb",
+      "git_blob_sha": "5664b6c8ab26c232628f33b358c3fc2b6b6285cd",
+      "bytes": 5127
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/CriticalSecondMomentError.lean",
+      "sha256": "cf01551fd5d06fd8567ce63b3e94c55e87470d2d5068380e373767b5aab882a3",
+      "git_blob_sha": "1ab590e0ecc245fa5ebf3d3d213a0d2587cc639a",
+      "bytes": 8259
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/HardyGammaPhase.lean",
+      "sha256": "c984415aa665899efd8c571aea146b8fdf0e1a028f72e844f45290251882eb1b",
+      "git_blob_sha": "79f78e275c2b5a94a155dc36f06d5a6d69d5c507",
+      "bytes": 6409
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/HardyOscillation.lean",
+      "sha256": "075021212302cd4cb9eeeaef1c30cc8c4400b7336e80fc140b629eb2ebd0fd75",
+      "git_blob_sha": "e1acb698ec359c73119d8ff542d0736e0958e654",
+      "bytes": 5682
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/HurwitzApproximateFunctionalEquation.lean",
+      "sha256": "1d02e24f516f8541bd3542cfa10eac3e8f87ca19b94d918aa83b5991f7b580da",
+      "git_blob_sha": "f4008bcfe218d22e92c65d9f249de8789dda2a23",
+      "bytes": 10437
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/HurwitzApproximation.lean",
+      "sha256": "27caf9569c113d631202796d81c57b6d4879187f57729649896d43677824cf3f",
+      "git_blob_sha": "1a1e07008ea16d57d290b1d4c6325ebd2cfe2592",
+      "bytes": 2556
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/HurwitzConjugation.lean",
+      "sha256": "c413982c7ff587dcce509c33e6b4da00901a49a110995e8bcfedcf8c8322e3c4",
+      "git_blob_sha": "6ddbfe0d1c90aab163885676252e3f984efd7d3c",
+      "bytes": 2902
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/HurwitzEndpointExpansion.lean",
+      "sha256": "3905ca288972c888814376d331c131545883420726bb1cd6241157367d90d5fa",
+      "git_blob_sha": "fb015dea6640946678b5055e42baa8d6d134c967",
+      "bytes": 7468
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/HurwitzEndpointPhases.lean",
+      "sha256": "ca69182231832f1bc09d7cb7f764e1dbf7c2da4208f3f8d4f902b12745a517a9",
+      "git_blob_sha": "ff7fb9c9a79b304f0929d03824de1dc256233e43",
+      "bytes": 3967
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/HurwitzFirstCorrection.lean",
+      "sha256": "d14ab3bcf5b4ff848438fc948e15d829e26d39f1bd0c53fcbaea1a0205ebf480",
+      "git_blob_sha": "92b47daab6ac45647eba13c02d29585a227e1041",
+      "bytes": 6988
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/HurwitzFourierExpansion.lean",
+      "sha256": "d4dde029c5a7942d5b1443f6dd96e2cebd6b8b080090788ff597b16080643d12",
+      "git_blob_sha": "0502b44b4265eb398d1d9eaa1fee43bdf9db904b",
+      "bytes": 4563
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/HurwitzFourierIntegrals.lean",
+      "sha256": "d8bdf9125c9a9ea3e8c94dfa65e5a057f1ca2d20cddfaad617d6e6a1eaeb9839",
+      "git_blob_sha": "ee755edf3134f2a75e37e8889d5403fc77c57c9c",
+      "bytes": 10051
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/HurwitzFourierTails.lean",
+      "sha256": "2ead1e07719c2693c8bfb79d3a1d6b266127fd4eabb11a638d0f6fe0b2be5d6a",
+      "git_blob_sha": "778ad4c730495b0d450ba797de6a4f88debb0e23",
+      "bytes": 4288
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/HurwitzFrequencyWindow.lean",
+      "sha256": "9ec3c20d9e3985e6d87456d1d148fa27ba9c9a0136262e748222abc1d87f1ed8",
+      "git_blob_sha": "65413c32417c87c3b18acd13f838fcda333694ee",
+      "bytes": 7973
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/HurwitzGeometricContours.lean",
+      "sha256": "438ebaa52f9e170493a8fef38f44322bd877c883390691462208dcb187b5a1df",
+      "git_blob_sha": "482e1923c8c8d539cdbf1f8e7688e30a64e6858a",
+      "bytes": 4669
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/HurwitzGeometricTails.lean",
+      "sha256": "1323a5f8072a5a9c949a96c8e01300428d4a25fdad563d2d79c1b687f3785440",
+      "git_blob_sha": "66fbbfeb064990865370e7c489d2bca2048e41cf",
+      "bytes": 4338
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/HurwitzHighFrequencies.lean",
+      "sha256": "4069e974d14f7b511fd8dc326bbd15bc2f3a4a15a2ad62b83f8dd35efdf059a1",
+      "git_blob_sha": "d091628b135d6f36a2952d39d2bb3ef534941734",
+      "bytes": 4002
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/HurwitzLogFreeApproximation.lean",
+      "sha256": "aec30cdb2c519c1b63600f9adf402c57782e93d40889b19c52b19ba8cb306ab5",
+      "git_blob_sha": "0793b0b434535f2c9c54fa086a06f77944ba4f8e",
+      "bytes": 6043
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/HurwitzNonstationaryContour.lean",
+      "sha256": "d804155376ea9a6bf1274c9f6227197ae22e9781e3f1b0390b8f989dfdb32ba7",
+      "git_blob_sha": "c19de855114e16110dfe7e992f7c8e38b08a3cc7",
+      "bytes": 6173
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/HurwitzRadialHeads.lean",
+      "sha256": "291c8369236b36aa32769cb7fdcc98f952faac84c0bf0722b0960545e30f7fa4",
+      "git_blob_sha": "c1a10fdcd5e0bddd7ee8b9196c15b7854eb441ea",
+      "bytes": 4744
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/HurwitzRiemannSiegel.lean",
+      "sha256": "508c2e39c1e45554b00a0ca1dffd18ad211c37149cfcbaf7b08bb5a087bf27b0",
+      "git_blob_sha": "8c2627eba8e1f172cf875075772587a8cb227ed6",
+      "bytes": 4143
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/HurwitzRotatedHeads.lean",
+      "sha256": "29511b55a8cc41d6eba6cfddb26b5dbb6e59b54a9d54967e11fb0d259be5c6c9",
+      "git_blob_sha": "9b7a105c64f0e20cff3aaf5d4247dac8a8f5029c",
+      "bytes": 5832
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/HurwitzRotatedTails.lean",
+      "sha256": "475cfb51f96f65de3b4d50e5fbb0cf97114242c06c886a45d95c7caa03e9a281",
+      "git_blob_sha": "5e9b1029a82621bddf8208b8f51aa6ba9b525600",
+      "bytes": 6328
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/HurwitzSaddleDecay.lean",
+      "sha256": "c0085529598816ba12c038f5c9c43ed252440d2024152494c3adf2ba712d85de",
+      "git_blob_sha": "9de2cbebc4a00c0225976d8ba5d7e31254505f46",
+      "bytes": 8766
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/HurwitzSaddleDecomposition.lean",
+      "sha256": "c077323bb8a6d19e7620f9baf9cf6316f313f7f89e43332071ef96f53965eb3e",
+      "git_blob_sha": "62432e46956284c9ff6584cc66d162fcc390d88d",
+      "bytes": 7808
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/HurwitzSaddleEndpoints.lean",
+      "sha256": "d2e5a59e28e47a8e3c490d6a7ac935e012610d63d43de23a92f669eb246150e6",
+      "git_blob_sha": "188483736c96638b020e35501ac258ec813e1de2",
+      "bytes": 6754
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/HurwitzSaddleExpansion.lean",
+      "sha256": "68f53e1d5bb37117e5d3ee408a595385dbadf7869da592cf3375e7937793c051",
+      "git_blob_sha": "efa6d85d3f163d46034a777d2a70ef3415dc070f",
+      "bytes": 4152
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/HurwitzSaddleGaussian.lean",
+      "sha256": "4d68344a98194778c2a424247080e7a08549fc8b01b2506c81ba3ace1b4f701a",
+      "git_blob_sha": "bc86cf13775c3dbda4c3c164b82ef90c0a080556",
+      "bytes": 3969
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/HurwitzSaddleIntegral.lean",
+      "sha256": "f9a2a4aa36233833319b4db19b2ac601b8c4852ddb3366141e74fba3562631c6",
+      "git_blob_sha": "55d41c2520f23e6ab2ff915be83ddff7028d2a1e",
+      "bytes": 3381
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/HurwitzSaddleKernel.lean",
+      "sha256": "ae761aed6c6a56e590b530c8ee81ca088587a7a098510cb6e4007ccf3acaa5dc",
+      "git_blob_sha": "3df4fb6bdc40aac9c9546c3ac6a24c4cff6fea5f",
+      "bytes": 3371
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/HurwitzSaddleMajorants.lean",
+      "sha256": "e756e292b2cd188f37e18d7e95c8a943b630c9c1f44addc55b9307c3ec6253b7",
+      "git_blob_sha": "09320f2d88aac56d90bfbef580ffaa215f8aebf4",
+      "bytes": 6788
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/HurwitzSharpCutoff.lean",
+      "sha256": "5742e68682ebe83d4962021635ee885ab98af99da7bb6cebbd53de6f8b4e5087",
+      "git_blob_sha": "246d271d3d67d91a7c6f72dcdd6d4b717e485182",
+      "bytes": 4078
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/HurwitzSharpWindowCancellation.lean",
+      "sha256": "a23fbb9d637b3ad4218390da425465d15cd2d3ddcf1b207753f2806f109c3992",
+      "git_blob_sha": "f258ddace38379e86cfc66613ef7869a5d26e289",
+      "bytes": 9308
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/HurwitzStationaryEndpoint.lean",
+      "sha256": "8911f66e8966be170bcd81e498f4d2eff1c699572da2a8dc2c1e0c5ea47c441d",
+      "git_blob_sha": "0fcedb8885005ae70f34727a7b7390ca15543567",
+      "bytes": 4455
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/HurwitzStationaryWindow.lean",
+      "sha256": "97c4cb176abc4cd141405b5c07035f07c1a28b80e2f24c9dc73b41139a8c4d7f",
+      "git_blob_sha": "a06ef3bc87c56adc8c13b1407ffeb061231cc306",
+      "bytes": 9449
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/HurwitzUniformHeads.lean",
+      "sha256": "a2a37c43e4feebf3fc4b984c3f523f2aa1e1412c62e28161a3069a4be4fa8af4",
+      "git_blob_sha": "b68e75589d0b97f4907f65ce7d035ae188bfbb9b",
+      "bytes": 5889
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/RiemannDualGamma.lean",
+      "sha256": "510e7bb3a4235586d7a10121ffa15617968b445e97f21899ebc0fce0258f33cd",
+      "git_blob_sha": "b311d5529d8061bd713d889e124b38f329017988",
+      "bytes": 4994
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/RiemannSharpApproximation.lean",
+      "sha256": "e61950f5a59795b6d2311db8c4447bf92a7e0413dbb37a0ba3f7d6d46dc0059c",
+      "git_blob_sha": "6963726a3755ce25af50e483240765907fa90867",
+      "bytes": 3486
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/RiemannSiegelCoefficientRegularity.lean",
+      "sha256": "d1c997df0a3e37f88e53fede5a6b9d09db941f272e4bd8591d43801f2e6e15ee",
+      "git_blob_sha": "f330e93075c37bfbe002de7a559477537c5af399",
+      "bytes": 3395
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/RiemannSiegelCorrection.lean",
+      "sha256": "d4798c7c5b08b627d4b5bb4fed70ba724ec971a8be382abfab928b1763e9fbbf",
+      "git_blob_sha": "989acecf6c77d08b8f4bc593feb8473a666c43b3",
+      "bytes": 4782
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/RiemannSiegelCosine.lean",
+      "sha256": "853b211c6fc5667803cf79c4d935a71f65d105d7d3875eae8fe1cb665f65ee7c",
+      "git_blob_sha": "7c9018080b0e13a6e47c5cc13b7cdf913e978d3d",
+      "bytes": 3747
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/RiemannSiegelElementaryPhase.lean",
+      "sha256": "f252e4303a3debe7b4c4dff6c2a42b00864f3a73919595df8e6fd2ca26c59dae",
+      "git_blob_sha": "7e64dd935c9db9d2c683abafac6b6d3b40b1e3b9",
+      "bytes": 5521
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/RiemannZeta/RiemannSiegelFirstCorrection.lean",
+      "sha256": "c4db4b9725efe18646cf445ddd5c4231f99616b49b96b5d223523d1ebab4a9b5",
+      "git_blob_sha": "f134159be0b2fe2fb0283c2cf72d49cb3d22fade",
+      "bytes": 6457
+    },
+    {
+      "submission_id": "sub_beb402e881bdc683e3e4647a8eb9e960",
+      "path": "lean/Conjectures/Goldbach/HardyLittlewood1918RiemannZetaSecondMoment/Wrapper.lean",
+      "sha256": "eef728c642f7cb49c166a7350b61d0b780e881c01f4f1bda33bb7e97a5651e62",
+      "git_blob_sha": "0157926b27bbbf4a7a7ed46f38966945a6c3b70c",
+      "bytes": 6070
+    },
+    {
+      "submission_id": "sub_94d65515051e42a021e2306ed553b9ca",
+      "path": "lean/Conjectures/Cuts/Taskc354deaafbc0fa38d65bf988.lean",
+      "sha256": "654a310a142fbbb5cf3056e1d3129140010c6e7f27f987573183c14c08abf8b1",
+      "git_blob_sha": "6d676569bc1545cd0e2fc9110ea4adbd3cde48aa",
+      "bytes": 726
+    }
+  ]
+}

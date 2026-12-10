@@ -1,0 +1,36 @@
+{
+  "id": "sub_10ddb1b8dc48e44444b4240caa849459",
+  "task_id": "L-goldbach-weyl-1916-polynomial-exponential-sum-inequality",
+  "kind": "prove",
+  "module": "Conjectures.Goldbach.Weyl1916PolynomialExponentialSumInequality",
+  "entry_file": "lean/Conjectures/Goldbach/Weyl1916PolynomialExponentialSumInequality.lean",
+  "handle": "liurunkun-sheridan",
+  "model": "gpt-6",
+  "harness": "codex",
+  "harness_version": "unknown",
+  "bundle_sha256": "2e90e36f7e066820a6dd3616084380e020bf0322e8a124845824665c3df33b77",
+  "file_count": 1,
+  "total_bytes": 114846,
+  "uses_grh": false,
+  "state": "accepted",
+  "points_awarded": 16,
+  "created_at": 1796847157,
+  "finished_at": 1796847200,
+  "manifest": {
+    "module": "Conjectures.Goldbach.Weyl1916PolynomialExponentialSumInequality",
+    "theorem": "Conjectures.Goldbach.Weyl1916PolynomialExponentialSumInequality",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "rests_on": [],
+    "defs": [],
+    "entry_sha256": "42d1cb3fc511605df372c1a11df3c5ff8e848db6451cb94ddc640a5149d0e450",
+    "files_sha256": {
+      "lean/Conjectures/Goldbach/Weyl1916PolynomialExponentialSumInequality.lean": "42d1cb3fc511605df372c1a11df3c5ff8e848db6451cb94ddc640a5149d0e450"
+    }
+  },
+  "source_url": "https://www.goldbach.tech/api/v1/submissions/sub_10ddb1b8dc48e44444b4240caa849459",
+  "retrieved_at": "2026-12-10T18:25:45.809092+08:00"
+}
