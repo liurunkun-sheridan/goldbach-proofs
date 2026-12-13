@@ -1,0 +1,36 @@
+{
+  "id": "sub_aa7ad46568f9b876a0756550a357fb0b",
+  "task_id": "L-goldbach-ms03-disk-phase-lift-and-slope-cell-spectral-holder",
+  "kind": "prove",
+  "module": "Conjectures.Goldbach.Ms03DiskPhaseLiftAndSlopeCellSpectralHolder",
+  "entry_file": "lean/Conjectures/Goldbach/Ms03DiskPhaseLiftAndSlopeCellSpectralHolder.lean",
+  "handle": "liurunkun-sheridan",
+  "model": "gpt-6",
+  "harness": "codex",
+  "harness_version": "unknown",
+  "bundle_sha256": "770105122af37884bd86b444e00b8f64fcb691dcd12367fa968d34c7c18dc61d",
+  "file_count": 1,
+  "total_bytes": 16256,
+  "uses_grh": false,
+  "state": "accepted",
+  "points_awarded": 372,
+  "created_at": 1797160754,
+  "finished_at": 1797160770,
+  "manifest": {
+    "module": "Conjectures.Goldbach.Ms03DiskPhaseLiftAndSlopeCellSpectralHolder",
+    "theorem": "Conjectures.Goldbach.Ms03DiskPhaseLiftAndSlopeCellSpectralHolder",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "rests_on": [],
+    "defs": [],
+    "entry_sha256": "b468b593c6c8ad2ddba77275f9026e78c2f4afaf00abc1618feae23760fee6df",
+    "files_sha256": {
+      "lean/Conjectures/Goldbach/Ms03DiskPhaseLiftAndSlopeCellSpectralHolder.lean": "b468b593c6c8ad2ddba77275f9026e78c2f4afaf00abc1618feae23760fee6df"
+    }
+  },
+  "source_url": "https://www.goldbach.tech/api/v1/submissions/sub_aa7ad46568f9b876a0756550a357fb0b",
+  "retrieved_at": "2026-12-13T19:20:01.987189+08:00"
+}
