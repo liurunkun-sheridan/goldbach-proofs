@@ -1,0 +1,36 @@
+{
+  "id": "sub_ca834bd85d0f024f064aaeea75ad3dd7",
+  "task_id": "L-goldbach-ms04-shifted-archimedean-bessel-shear-profile",
+  "kind": "prove",
+  "module": "Conjectures.Goldbach.Ms04ShiftedArchimedeanBesselShearProfile",
+  "entry_file": "lean/Conjectures/Goldbach/Ms04ShiftedArchimedeanBesselShearProfile.lean",
+  "handle": "liurunkun-sheridan",
+  "model": "gpt-6",
+  "harness": "codex",
+  "harness_version": "unknown",
+  "bundle_sha256": "3a99fcaebdd648f84b7347fc8d7e82033158b00917baeb3d73982954d725d97c",
+  "file_count": 1,
+  "total_bytes": 38473,
+  "uses_grh": false,
+  "state": "accepted",
+  "points_awarded": 498,
+  "created_at": 1797161798,
+  "finished_at": 1797161842,
+  "manifest": {
+    "module": "Conjectures.Goldbach.Ms04ShiftedArchimedeanBesselShearProfile",
+    "theorem": "Conjectures.Goldbach.Ms04ShiftedArchimedeanBesselShearProfile",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "rests_on": [],
+    "defs": [],
+    "entry_sha256": "300ba1690104125b6e5320908d146f7e28fadb70f02704f938c264dda1446cf9",
+    "files_sha256": {
+      "lean/Conjectures/Goldbach/Ms04ShiftedArchimedeanBesselShearProfile.lean": "300ba1690104125b6e5320908d146f7e28fadb70f02704f938c264dda1446cf9"
+    }
+  },
+  "source_url": "https://www.goldbach.tech/api/v1/submissions/sub_ca834bd85d0f024f064aaeea75ad3dd7",
+  "retrieved_at": "2026-12-13T19:37:29.858892+08:00"
+}
